@@ -39,11 +39,11 @@ I’m a relatively new self-taught front-end developer who loves to learn throug
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Clean up merged Git branches and worktrees](https://chrispennington.dev/blog/delete-gone-git-branches/)
 - [Use separate Git for work and personal](https://chrispennington.dev/blog/git-commit-email-per-folder/)
 - [CSS Your Agent Won&#39;t Write &lpar;UtahJS 2026&rpar;](https://chrispennington.dev/blog/css-your-agent-wont-write-utahjs-2026/)
 - [Stop Installing Packages the Second They&#39;re Published](https://chrispennington.dev/blog/stop-installing-packages-the-second-theyre-published/)
 - [Predictability is a Superpower](https://chrispennington.dev/blog/predictability-is-a-superpower/)
-- [Learning to Think Differently](https://chrispennington.dev/blog/learning-to-think-differently/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more posts...][blog]
